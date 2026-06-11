@@ -1,0 +1,9 @@
+{
+  "name": "Neon Nerdsnipe",
+  "description": "Take home-test / puzzle for the Neon Software Engineer role",
+  "version": "1.0.0",
+  "author": "Trevor Peace - tpeace@gmail.com",
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}
